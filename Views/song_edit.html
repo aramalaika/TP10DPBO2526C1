@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meloire | Edit Song</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h1 class="logo">meloire<span> ♡</span></h1>
+            <p class="tagline">your mood, your melody.</p>
+
+            <nav>
+                <a href="index.php" class="nav-link">⌂ Dashboard</a>
+                <a href="index.php?page=moods" class="nav-link">♡ Mood Collection</a>
+                <a href="index.php?page=songs" class="nav-link active">♫ Songs</a>
+                <a href="index.php?page=journals" class="nav-link">✎ My Journal</a>
+                <a href="index.php?page=playlists" class="nav-link">▤ Playlists</a>
+            </nav>
+
+            <p class="sidebar-note">made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">UPDATE YOUR COLLECTION</p>
+                    <h2>Edit Song ♫</h2>
+                    <p class="subtitle">Make changes to your favorite melody.</p>
+                </div>
+            </header>
+
+            <section class="form-card">
+                <div class="form-decoration">♫ ♡</div>
+
+                <h3>Song Details</h3>
+                <p class="form-description">Update the song information below.</p>
+
+                <form action="index.php?page=songs&action=update&id={{ID}}" method="POST">
+
+                    <div class="form-group">
+                        <label>Song Title</label>
+                        <input type="text" name="judul" value="{{JUDUL}}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Artist</label>
+                        <input type="text" name="artis" value="{{ARTIS}}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Album</label>
+                        <input type="text" name="album" value="{{ALBUM}}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Genre</label>
+                        <input type="text" name="genre" value="{{GENRE}}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Duration</label>
+                        <input type="text" name="durasi" value="{{DURASI}}" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mood</label>
+                        <select name="mood_id" required>
+                            {{MOOD_OPTIONS}}
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Update Song ♡</button>
+                        <a href="index.php?page=songs" class="btn-secondary">Cancel</a>
+                    </div>
+
+                </form>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

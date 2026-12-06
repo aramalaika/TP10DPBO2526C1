@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meloire | Mood Collection</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h1 class="logo">meloire<span> ♡</span></h1>
+            <p class="tagline">your mood, your melody.</p>
+
+            <nav>
+                <a href="index.php" class="nav-link">⌂ Dashboard</a>
+                <a href="index.php?page=moods" class="nav-link active">♡ Mood Collection</a>
+                <a href="index.php?page=songs" class="nav-link">♫ Songs</a>
+                <a href="index.php?page=journals" class="nav-link">✎ My Journal</a>
+                <a href="index.php?page=playlists" class="nav-link">▤ Playlists</a>
+                <a href="index.php?page=playlist_songs" class="nav-link">
+                    ♫ Playlist Songs
+                </a>
+            </nav>
+
+            <p class="sidebar-note">made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">EXPLORE YOUR FEELINGS</p>
+                    <h2>Mood Collection ♡</h2>
+                    <p class="subtitle">Every feeling deserves its own melody.</p>
+                </div>
+            </header>
+
+            <section class="welcome-card">
+                <p class="eyebrow">A LITTLE REMINDER</p>
+                <h3>It's okay to feel everything.</h3>
+                <p>Choose a mood and let music accompany your day.</p>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Your moods</h3>
+                        <p>All the colors of your feelings.</p>
+                    </div>
+
+                    <div>
+                        <span class="count-badge">{{TOTAL_DATA}} moods</span>
+                        <a href="index.php?page=moods&action=add" class="btn-primary">
+                            + Add New Mood
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mood-grid">
+                    {{MOOD_CARDS}}
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

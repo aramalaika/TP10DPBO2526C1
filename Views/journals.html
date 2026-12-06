@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meloire | My Journal</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h1 class="logo">meloire<span> ♡</span></h1>
+            <p class="tagline">your mood, your melody.</p>
+
+            <nav>
+                <a href="index.php" class="nav-link">⌂ Dashboard</a>
+                <a href="index.php?page=moods" class="nav-link">♡ Mood Collection</a>
+                <a href="index.php?page=songs" class="nav-link">♫ Songs</a>
+                <a href="index.php?page=journals" class="nav-link active">✎ My Journal</a>
+                <a href="index.php?page=playlists" class="nav-link">▤ Playlists</a>
+                <a href="index.php?page=playlist_songs" class="nav-link">
+                    ♫ Playlist Songs
+                </a>
+            </nav>
+
+            <p class="sidebar-note">made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">A SAFE SPACE FOR YOUR THOUGHTS</p>
+                    <h2>My Journal ✎</h2>
+                    <p class="subtitle">Write it down, feel it all, let it go.</p>
+                </div>
+            </header>
+
+            <section class="welcome-card">
+                <p class="eyebrow">TODAY'S LITTLE REMINDER</p>
+                <h3>Your feelings are always valid.</h3>
+                <p>Every story has a soundtrack. Save your moments here.</p>
+            </section>
+
+            <section class="section">
+                
+                <div class="section-heading">
+                    <div>
+                        <h3>Your memories</h3>
+                        <p>Little stories from your heart.</p>
+                    </div>
+
+                    <div class="section-actions">
+                        <span class="count-badge">{{TOTAL_DATA}} entries</span>
+
+                        <a href="index.php?page=journals&action=add" class="btn-primary">
+                            + Add New Journal ♡
+                        </a>
+                    </div>
+                </div>
+
+                <div class="journal-grid">
+                    {{JOURNAL_CARDS}}
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

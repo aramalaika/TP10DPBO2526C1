@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="assets/style.css">
+
+<div class="form-card">
+    <h2>Create New Playlist ♡</h2>
+    <p>Make a little collection of your favorite songs.</p>
+
+    <form action="index.php?page=playlists&action=save" method="POST">
+
+        <div class="form-group">
+            <label>Playlist Name</label>
+            <input
+                type="text"
+                name="nama_playlist"
+                placeholder="Contoh: Songs for Fall in Love"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Description</label>
+            <textarea
+                name="deskripsi"
+                placeholder="Tell us about this playlist..."
+                required
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Created Date</label>
+            <input
+                type="date"
+                name="tanggal_dibuat"
+                required
+            >
+        </div>
+
+        <button type="submit" class="btn-primary">
+            Save Playlist ♡
+        </button>
+
+        <a href="index.php?page=playlists" class="btn-secondary">
+            Cancel
+        </a>
+    </form>
+</div>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meloire | Edit Mood</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h1 class="logo">meloire<span> ♡</span></h1>
+            <p class="tagline">your mood, your melody.</p>
+
+            <nav>
+                <a href="index.php" class="nav-link">⌂ Dashboard</a>
+                <a href="index.php?page=moods" class="nav-link active">♡ Mood Collection</a>
+                <a href="index.php?page=songs" class="nav-link">♫ Songs</a>
+                <a href="index.php?page=journals" class="nav-link">✎ My Journal</a>
+                <a href="index.php?page=playlists" class="nav-link">▤ Playlists</a>
+            </nav>
+
+            <p class="sidebar-note">made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">A LITTLE CHANGE</p>
+                    <h2>Edit Your Mood ♡</h2>
+                    <p class="subtitle">
+                        Feelings can change, and that's okay.
+                    </p>
+                </div>
+            </header>
+
+            <section class="section">
+
+                <div class="form-card">
+
+                    <div class="form-decoration">୨୧ ♡ ୨୧</div>
+
+                    <h3>Update your feeling</h3>
+
+                    <p class="form-description">
+                        Make a little change to your mood collection.
+                    </p>
+
+                    <form method="POST"
+                          action="index.php?page=moods&action=update&id={{ID}}">
+
+                        <div class="form-group">
+                            <label for="nama_mood">Mood Name ♡</label>
+                            <input
+                                type="text"
+                                id="nama_mood"
+                                name="nama_mood"
+                                value="{{NAMA_MOOD}}"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="deskripsi">Tell us about this feeling</label>
+                            <textarea
+                                id="deskripsi"
+                                name="deskripsi"
+                                required
+                            >{{DESKRIPSI}}</textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <a href="index.php?page=moods"
+                               class="btn-secondary">
+                                Cancel
+                            </a>
+
+                            <button type="submit" class="btn-primary">
+                                Update My Mood ♡
+                            </button>
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

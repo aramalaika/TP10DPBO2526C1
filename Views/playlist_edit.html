@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="assets/style.css">
+
+<div class="form-card">
+    <h2>Edit Playlist ♡</h2>
+    <p>Update your little music collection.</p>
+
+    <form action="index.php?page=playlists&action=update&id={{ID}}" method="POST">
+
+        <div class="form-group">
+            <label>Playlist Name</label>
+            <input
+                type="text"
+                name="nama_playlist"
+                value="{{NAMA_PLAYLIST}}"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label>Description</label>
+            <textarea
+                name="deskripsi"
+                required
+            >{{DESKRIPSI}}</textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Created Date</label>
+            <input
+                type="date"
+                name="tanggal_dibuat"
+                value="{{TANGGAL_DIBUAT}}"
+                required
+            >
+        </div>
+
+        <button type="submit" class="btn-primary">
+            Update Playlist ♡
+        </button>
+
+        <a href="index.php?page=playlists" class="btn-secondary">
+            Cancel
+        </a>
+    </form>
+</div>

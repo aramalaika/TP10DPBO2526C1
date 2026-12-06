@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meloire | New Journal</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h1 class="logo">meloire<span> ♡</span></h1>
+            <p class="tagline">your mood, your melody.</p>
+
+            <nav>
+                <a href="index.php" class="nav-link">⌂ Dashboard</a>
+                <a href="index.php?page=moods" class="nav-link">♡ Mood Collection</a>
+                <a href="index.php?page=songs" class="nav-link">♫ Songs</a>
+                <a href="index.php?page=journals" class="nav-link active">✎ My Journal</a>
+                <a href="index.php?page=playlists" class="nav-link">▤ Playlists</a>
+            </nav>
+
+            <p class="sidebar-note">made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">A LITTLE SPACE FOR YOUR THOUGHTS</p>
+                    <h2>New Journal ✎</h2>
+                    <p class="subtitle">Write down what your heart feels today.</p>
+                </div>
+            </header>
+
+            <section class="form-card">
+                <div class="form-decoration">♡ ✎</div>
+
+                <h3>Today's Story</h3>
+                <p class="form-description">Every feeling deserves a little space.</p>
+
+                <form action="index.php?page=journals&action=save" method="POST">
+
+                    <div class="form-group">
+                        <label>Journal Title</label>
+                        <input type="text" name="judul"
+                               placeholder="Give your story a title..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Your Story</label>
+                        <textarea name="cerita" rows="6"
+                                  placeholder="Write what's on your mind..."
+                                  required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mood</label>
+                        <select name="mood_id" required>
+                            <option value="">Choose your mood</option>
+                            {{MOOD_OPTIONS}}
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" name="tanggal" required>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Save Journal ♡</button>
+                        <a href="index.php?page=journals" class="btn-secondary">Cancel</a>
+                    </div>
+
+                </form>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meloire | My Playlists</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h1 class="logo">meloire<span> ♡</span></h1>
+            <p class="tagline">your mood, your melody.</p>
+
+            <nav>
+                <a href="index.php" class="nav-link">⌂ Dashboard</a>
+                <a href="index.php?page=moods" class="nav-link">♡ Mood Collection</a>
+                <a href="index.php?page=songs" class="nav-link">♫ Songs</a>
+                <a href="index.php?page=journals" class="nav-link">✎ My Journal</a>
+                <a href="index.php?page=playlists" class="nav-link active">▤ Playlists</a>
+                <a href="index.php?page=playlist_songs" class="nav-link">♫ Playlist Songs</a>
+                <a href="index.php?page=playlist_songs" class="nav-link">
+                    ♫ Playlist Songs
+                </a>
+            </nav>
+
+            <p class="sidebar-note">made with love ♡</p>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL SOUNDTRACK</p>
+                    <h2>My Playlists ♡</h2>
+                    <p class="subtitle">A collection of songs for every version of you.</p>
+                </div>
+            </header>
+
+            <section class="welcome-card">
+                <p class="eyebrow">MADE FOR YOUR MOMENTS</p>
+                <h3>Every playlist tells a story.</h3>
+                <p>Collect the songs that make your moments unforgettable.</p>
+            </section>
+
+            <section class="section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Your playlists</h3>
+                        <p>Music collections made with love.</p>
+                    </div>
+
+                    <div class="section-actions">
+                        <span class="count-badge">{{TOTAL_DATA}} playlists</span>
+
+                        <a href="index.php?page=playlists&action=add" class="btn-primary">
+                            + Add New Playlist ♡
+                        </a>
+                    </div>
+                </div>
+
+                <div class="playlist-grid">
+                    {{PLAYLIST_CARDS}}
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
