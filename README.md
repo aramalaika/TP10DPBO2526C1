@@ -185,16 +185,25 @@ TP10DPBO2526C1/
 # 7. Dokumentasi Program
 
 ## A. Mood
-https://github.com/user-attachments/assets/b00b3b55-a578-4add-a706-aadde77fbc03
+https://github.com/user-attachments/assets/575b9e62-5e52-416b-90b8-3be001bc7f54
+
+
 
 ## B. Songs
-https://github.com/user-attachments/assets/4d8b5395-fa5a-46aa-ae28-efcc9f6950b1
+https://github.com/user-attachments/assets/9dfd1c90-a1fc-4373-96af-da4901ef6f5f
+
 
 ## C. Journals
-https://github.com/user-attachments/assets/2d655e67-432e-48e1-ba67-ed2b815b5c47
+https://github.com/user-attachments/assets/e66ec9c2-fbd9-4c7c-a4e4-3244b4ffb184
+
+
 
 ## D.Playlists
-https://github.com/user-attachments/assets/9e4aa050-8dc8-49ca-877d-01711d295155
+https://github.com/user-attachments/assets/78c50493-cd83-4215-bcf8-6b60e77b9f7f
+
+
 
 ## E. Playlists Songs
-https://github.com/user-attachments/assets/45a34158-2dd2-412f-979f-0f2bae48a7e6
+https://github.com/user-attachments/assets/a846c278-42a8-4fc8-855b-3c9e87253431
+
+
